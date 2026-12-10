@@ -1,0 +1,41 @@
+{
+ "id": "3cbda01ada9f49b6bd206d5f1ce1d008",
+ "input": {
+  "model": "bytedance/seedream-v5.5/text-to-image",
+  "size": "2336*3504",
+  "output_format": "png",
+  "prompt": "Cinematic photoreal portrait of a legendary Yoruba warrior general of the old Oyo Empire, West Africa, a man in his late thirties with deep dark-brown skin, powerful battle-hardened build, shaved head, short dense beard, three fine parallel vertical Yoruba tribal marks (pele) on each cheek, calm fierce eyes looking straight into the lens. He wears a hand-woven aso-oke wrap in deep indigo and rust with gold thread over one shoulder, a sleeveless dark leather war tunic studded with rows of cowrie shells, layered red coral and brass bead necklaces of a chief, leather-bound protective amulets (tira) tied on his upper arms, and an iron cuff on each wrist. In his right hand a broad curved iron cutlass (ada) with a carved wooden hilt rests against his shoulder; on his left arm a round shield of stretched cowhide with a painted indigo pattern. Behind him, out of focus, the red laterite earth and mud walls of an ancient Yoruba city at golden hour, warm dust in the air, faint silhouettes of his cavalry. Low camera angle, 85mm lens, shallow depth of field, warm low sun rim-lighting his shoulders with soft fill on the face, rich contrast. Pore-level skin texture, sweat sheen, scars on his forearms, natural asymmetry, living eyes with catch-lights. Regal, heroic, mythic. No text, no watermark."
+ },
+ "result": {
+  "id": "3cbda01ada9f49b6bd206d5f1ce1d008",
+  "model": "bytedance/seedream-v5.5/text-to-image",
+  "outputs": [
+   "yoruba-warrior-seedream-v1.png"
+  ],
+  "image_results": [
+   {
+    "background": "opaque"
+   }
+  ],
+  "model_usage": {
+   "layers": [
+    {
+     "size": "2336x3504"
+    }
+   ]
+  },
+  "has_nsfw_contents": null,
+  "status": "completed",
+  "created_at": "2026-12-10T22:35:33.843054264Z",
+  "error": "",
+  "completion_tokens": 31974,
+  "total_tokens": 31974,
+  "executionTime": 0,
+  "timings": {
+   "inference": 0
+  },
+  "charge_status": "pending",
+  "latency_ms": 22031,
+  "completed_at": "2026-12-10T22:35:55.874Z"
+ }
+}
