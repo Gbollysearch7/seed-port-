@@ -1,0 +1,19 @@
+{
+ "model": "google/nano-banana-3/edit",
+ "refs": [
+  "royal-contest/props/royal-throne/royal-throne-sheet-v1.png"
+ ],
+ "input": {
+  "model": "google/nano-banana-3/edit",
+  "prompt": "ONE photorealistic LOCATION REFERENCE SHEET, horizontal 16:9, split into THREE equal vertical panels side by side with thin white gutters, all three showing the SAME place with identical architecture, materials and light. Completely empty of people and animals. SETTING: the royal city of Old Oyo, the Yoruba empire of West Africa (present-day Nigeria), around 1750, a legendary and historically grounded world. Authentic Yoruba material culture: hand-woven aso-oke and indigo adire cloth, coral and glass beads, cowrie shells, brass, wrought iron, carved wood, leather and red laterite earth. THE ROYAL ARENA: an open-air, roughly circular amphitheatre inside the palace walls of Old Oyo. In the centre a level fighting ring of packed pale-ochre sand about fifteen metres across, its edge marked by a ring of white chalk and a low border of laid palm fronds. Around it rise five tiers of broad stepped seating built of red laterite rammed earth, worn smooth, with short carved wooden posts at intervals and woven palm-mat shade awnings on slender poles over the upper tiers. On the north side, facing the ring, the royal dais: a deep shaded veranda of the palace with red earthen walls and a row of tall carved Yoruba veranda pillars (opo) showing figures of warriors on horseback and kneeling women, a steep thatched roof above, and in front of it the king's raised seat exactly as in image 1 with its crimson parasol. Clay pots of oil-lamp torches on iron stands circle the ring. Beyond the walls: palm trees, baobab and a hazy pale harmattan sky. Hot late-afternoon sun from the west, long shadows, warm dust in the air. PANEL 1 (left): wide establishing view from the top tier opposite the king, the whole ring, the tiers and the royal dais in the background. PANEL 2 (middle): from the centre of the sand ring at standing eye height, looking up at the royal dais, the throne and parasol and the carved veranda pillars. PANEL 3 (right): from beside the throne on the dais looking down across the ring to the tiered seating opposite. Real photography, true-to-life colour, subtle film grain, natural imperfections, believable and lived-in, not a render, not a cartoon, not a costume-party look. No text, no captions, no labels, no numbers, no watermark. ",
+  "aspect_ratio": "16:9",
+  "resolution": "2k",
+  "thinking_level": "high"
+ },
+ "result": {
+  "id": "662989973b784efa834e90a13d54949d",
+  "status": "completed",
+  "price": null,
+  "created_at": "2026-12-10T23:23:34.69231371Z"
+ }
+}

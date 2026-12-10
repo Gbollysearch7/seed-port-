@@ -1,0 +1,16 @@
+{
+ "model": "bytedance/seedream-v5.5/text-to-image",
+ "refs": [],
+ "input": {
+  "model": "bytedance/seedream-v5.5/text-to-image",
+  "prompt": "ONE photorealistic PROP REFERENCE SHEET, horizontal 16:9, split into THREE equal vertical panels side by side with thin white gutters, all three showing the SAME object(s) with identical design, materials, wear and colours, on a warm light-grey seamless studio background with soft even light and gentle contact shadows. No people, no hands. SETTING: the royal city of Old Oyo, the Yoruba empire of West Africa (present-day Nigeria), around 1750, a legendary and historically grounded world. Authentic Yoruba material culture: hand-woven aso-oke and indigo adire cloth, coral and glass beads, cowrie shells, brass, wrought iron, carved wood, leather and red laterite earth. THE PROP: the champion's prize, presented by the king: on a round carved iroko-wood tray with a lid-like raised rim, a ceremonial royal sword (ida) with a straight iron blade sheathed in a scabbard fully covered in coral red, white and gold glass beadwork, a heavy rope necklace of large coral beads coiled beside it, and a folded length of ivory-and-gold aso-oke cloth. PANEL 1 (left): the whole tray from a three-quarter high angle. PANEL 2 (middle): the beaded sword drawn halfway from its sheath. PANEL 3 (right): close-up of the coral necklace on the folded cloth. Real photography, true-to-life colour, subtle film grain, natural imperfections, believable and lived-in, not a render, not a cartoon, not a costume-party look. No text, no captions, no labels, no numbers, no watermark. ",
+  "size": "2816*1584",
+  "output_format": "png"
+ },
+ "result": {
+  "id": "ccbb8655df2c4299abf571cfa921912f",
+  "status": "completed",
+  "price": null,
+  "created_at": "2026-12-10T23:22:57.82038295Z"
+ }
+}

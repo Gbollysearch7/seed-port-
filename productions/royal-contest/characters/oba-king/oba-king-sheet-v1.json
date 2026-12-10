@@ -1,0 +1,16 @@
+{
+ "model": "bytedance/seedream-v5.5/text-to-image",
+ "refs": [],
+ "input": {
+  "model": "bytedance/seedream-v5.5/text-to-image",
+  "prompt": "ONE photorealistic CHARACTER REFERENCE SHEET, horizontal 16:9, split into THREE equal vertical panels side by side with thin white gutters, all three showing the SAME person with an identical face, tribal marks, hair, skin and costume. Every panel uses the same plain warm light-grey seamless studio backdrop and the same soft even key light with gentle fill, true-to-life deep skin tones with rich shadow detail. PANEL 1 (left): front-facing head-and-shoulders close-up, looking straight into the lens, sharp detail on eyes, skin texture and facial marks. PANEL 2 (middle): three-quarter view head-and-shoulders close-up turned to the left, showing the head, headwear, ears, jewellery and marks from the side. PANEL 3 (right): FULL-LENGTH COSTUME panel, the whole body head to toe, standing facing camera, feet fully inside the frame, so every garment, bead, amulet, weapon and the footwear read clearly. 85mm lens for the close-ups, 50mm for the full length. Pore-level skin texture, natural asymmetry, living eyes with catch-lights. SETTING: the royal city of Old Oyo, the Yoruba empire of West Africa (present-day Nigeria), around 1750, a legendary and historically grounded world. Authentic Yoruba material culture: hand-woven aso-oke and indigo adire cloth, coral and glass beads, cowrie shells, brass, wrought iron, carved wood, leather and red laterite earth. THE CHARACTER: Oba Adeyemi, the Alaafin, the king of Oyo, a stately, heavy-set man in his early sixties, deep brown skin, a short grey beard, wise heavy-lidded eyes, slow regal stillness. CROWN: a tall conical Yoruba beaded crown (ade) entirely covered in tiny coral red, cobalt blue, white and gold glass beads in interlocking patterns, with small beaded birds around it and a larger beaded bird on the top, and a veil of long strands of small coral and white beads hanging from the rim to his upper lip, so his eyes are glimpsed between the strands. ROBES: an immense agbada of heavy hand-woven aso-oke in ivory white and gold with dense embroidered panels at the chest, worn over a matching buba and wide sokoto trousers, the sleeves folded back over his shoulders. JEWELLERY: many heavy ropes of large coral beads at the neck, coral wristlets, a brass ring on each hand. In his right hand a beaded horsetail fly whisk (irukere), in his left a tall beaded staff of office. Beaded slippers. Expression: unreadable, judging. Real photography, true-to-life colour, subtle film grain, natural imperfections, believable and lived-in, not a render, not a cartoon, not a costume-party look. No text, no captions, no labels, no numbers, no watermark. ",
+  "size": "2816*1584",
+  "output_format": "png"
+ },
+ "result": {
+  "id": "f578826fc5794bb58b8170af049c5c32",
+  "status": "completed",
+  "price": null,
+  "created_at": "2026-12-10T23:22:57.616853618Z"
+ }
+}
