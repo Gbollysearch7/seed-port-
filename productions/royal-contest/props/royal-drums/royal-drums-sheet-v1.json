@@ -1,0 +1,17 @@
+{
+ "model": "google/nano-banana-3/text-to-image",
+ "refs": [],
+ "input": {
+  "model": "google/nano-banana-3/text-to-image",
+  "prompt": "ONE photorealistic PROP REFERENCE SHEET, horizontal 16:9, split into THREE equal vertical panels side by side with thin white gutters, all three showing the SAME object(s) with identical design, materials, wear and colours, on a warm light-grey seamless studio background with soft even light and gentle contact shadows. No people, no hands. SETTING: the royal city of Old Oyo, the Yoruba empire of West Africa (present-day Nigeria), around 1750, a legendary and historically grounded world. Authentic Yoruba material culture: hand-woven aso-oke and indigo adire cloth, coral and glass beads, cowrie shells, brass, wrought iron, carved wood, leather and red laterite earth. THE PROPS: the royal drums of the court: a gangan hourglass talking drum with leather tension cords, two goatskin heads and a shoulder strap; a large dundun iya-ilu lead talking drum; a set of three bata drums, conical double-headed, wrapped with leather straps and hung with small brass bells; two curved wooden drumsticks. Wood dark and polished by hands, skins pale and worn at the centre. PANEL 1 (left): the whole set arranged together. PANEL 2 (middle): the gangan talking drum alone, side view showing the cords. PANEL 3 (right): the bata drums close, with the bells and straps. Real photography, true-to-life colour, subtle film grain, natural imperfections, believable and lived-in, not a render, not a cartoon, not a costume-party look. No text, no captions, no labels, no numbers, no watermark. ",
+  "aspect_ratio": "16:9",
+  "resolution": "2k",
+  "thinking_level": "high"
+ },
+ "result": {
+  "id": "876e141d479c4574b2a73f8e91bae77c",
+  "status": "completed",
+  "price": null,
+  "created_at": "2026-12-10T23:09:31.594889675Z"
+ }
+}

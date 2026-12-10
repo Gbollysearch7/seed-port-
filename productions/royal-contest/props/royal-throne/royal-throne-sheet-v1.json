@@ -1,0 +1,17 @@
+{
+ "model": "google/nano-banana-3/text-to-image",
+ "refs": [],
+ "input": {
+  "model": "google/nano-banana-3/text-to-image",
+  "prompt": "ONE photorealistic PROP REFERENCE SHEET, horizontal 16:9, split into THREE equal vertical panels side by side with thin white gutters, all three showing the SAME object(s) with identical design, materials, wear and colours, on a warm light-grey seamless studio background with soft even light and gentle contact shadows. No people, no hands. SETTING: the royal city of Old Oyo, the Yoruba empire of West Africa (present-day Nigeria), around 1750, a legendary and historically grounded world. Authentic Yoruba material culture: hand-woven aso-oke and indigo adire cloth, coral and glass beads, cowrie shells, brass, wrought iron, carved wood, leather and red laterite earth. THE ROYAL SEAT: a carved dark iroko-wood throne stool with a tall back, its seat and back fully covered in intricate glass beadwork in coral red, cobalt blue, white and gold forming interlocking patterns and a stylised beaded bird on the crest, a spotted leopard skin draped over the seat and a smaller one as a footrest, set on a low raised platform of polished red earth with three steps. Above it stands a huge royal state umbrella (parasol) of crimson velvet and gold-embroidered cloth with a deep fringe, on a tall carved pole. PANEL 1 (left): the throne and parasol front-on, the whole parasol inside the frame. PANEL 2 (middle): three-quarter view of the throne stool alone, close enough to read the beadwork and leopard skin. PANEL 3 (right): close-up of the beaded crest bird and the carved wooden legs. Real photography, true-to-life colour, subtle film grain, natural imperfections, believable and lived-in, not a render, not a cartoon, not a costume-party look. No text, no captions, no labels, no numbers, no watermark. ",
+  "aspect_ratio": "16:9",
+  "resolution": "2k",
+  "thinking_level": "high"
+ },
+ "result": {
+  "id": "ec7a4302b977413a85133216cdf221c7",
+  "status": "completed",
+  "price": null,
+  "created_at": "2026-12-10T23:08:40.528090905Z"
+ }
+}

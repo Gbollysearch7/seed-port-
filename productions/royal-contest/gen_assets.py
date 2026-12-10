@@ -11,6 +11,8 @@ KEY = os.environ.get("ATLAS_CLOUD_API_KEY") or next(l.split("=", 1)[1].strip() f
                                                     if l.startswith("ATLAS_CLOUD_API_KEY="))
 BASE, H = "https://api.atlascloud.ai/api/v1", {"Authorization": f"Bearer {KEY}"}
 T2I, EDIT = "google/nano-banana-3/text-to-image", "google/nano-banana-3/edit"
+SEEDREAM_T2I, SEEDREAM_EDIT = "bytedance/seedream-v5.5/text-to-image", "bytedance/seedream-v5.5/edit"
+SEEDREAM_SIZE = {"16:9": "2816*1584", "21:9": "3136*1344"}
 HERO_REF = ROOT.parent / "yoruba-warrior" / "yoruba-warrior-nanobanana-v1.png"
 
 WORLD = ("SETTING: the royal city of Old Oyo, the Yoruba empire of West Africa (present-day Nigeria), around 1750, a legendary "
@@ -162,20 +164,32 @@ def go(name):
                "thinking_level": "high"}
     if refs:
         payload["reference_images"] = [upload(r) for r in refs]; time.sleep(8)
-    for attempt in range(10):
-        r = requests.post(f"{BASE}/model/generateImage", headers={**H, "Content-Type": "application/json"}, json=payload, timeout=120)
-        if r.status_code >= 400: return f"FAIL {name} submit {r.status_code}: {r.text[:300]}"
+    def run(pl):
+        r = requests.post(f"{BASE}/model/generateImage", headers={**H, "Content-Type": "application/json"}, json=pl, timeout=120)
+        if r.status_code >= 400: return {"status": "failed", "error": f"submit {r.status_code}: {r.text[:300]}"}
         jid = r.json().get("data", r.json())["id"]; t0 = time.time()
         while True:
             time.sleep(5)
             try: j = requests.get(f"{BASE}/model/prediction/{jid}", headers=H, timeout=60).json().get("data")
             except Exception: continue
-            if j["status"] in ("completed", "failed") or time.time() - t0 > 600: break
-        if j["status"] == "completed": break
-        err = str(j.get("error"))
-        if any(s in err for s in ("exhausted", "still being prepared", "retry")) and attempt < 9:
-            print(f"  {name}: {err[:60]} -> retry {attempt+1}/9 in {30+15*attempt}s", flush=True); time.sleep(30+15*attempt); continue
-        return f"FAIL {name}: {err[:300]}"
+            if j["status"] in ("completed", "failed"): return j
+            if time.time() - t0 > 600: return {"status": "failed", "error": f"timeout {jid}"}
+    BUSY = ("exhausted", "still being prepared", "retry")
+    for attempt in range(3):  # Nano Banana 3 first
+        j = run(payload)
+        if j["status"] == "completed" or not any(b in str(j.get("error")) for b in BUSY): break
+        print(f"  {name}: nano banana 3 busy -> retry {attempt+1}/3 in 30s", flush=True); time.sleep(30)
+    if j["status"] != "completed":  # fallback: Seedream v5.5 on Atlas, same prompt and references
+        model = SEEDREAM_EDIT if refs else SEEDREAM_T2I
+        payload = {"model": model, "prompt": prompt, "size": SEEDREAM_SIZE.get(payload["aspect_ratio"], "2816*1584"),
+                   "output_format": "png", **({"reference_images": payload["reference_images"]} if refs else {})}
+        print(f"  {name}: falling back to {model}", flush=True)
+        for attempt in range(4):
+            j = run(payload)
+            if j["status"] == "completed" or not any(b in str(j.get("error")) for b in BUSY): break
+            time.sleep(30)
+    if j["status"] != "completed": return f"FAIL {name}: {str(j.get('error'))[:300]}"
+    t0 = time.time()
     out.write_bytes(requests.get(j["outputs"][0], timeout=300).content)
     meta = {"model": model, "refs": [str(r.relative_to(ROOT.parent)) for r in refs],
             "input": {k: v for k, v in payload.items() if k != "reference_images"},
@@ -187,6 +201,6 @@ todo = sys.argv[1:] or list(JOBS)
 while todo:  # run in waves: a job whose reference images don't exist yet waits for the next wave
     ready = [n for n in todo if all(Path(r).exists() for r in JOBS[n][2])]
     if not ready: sys.exit(f"blocked, missing references for: {todo}")
-    with cf.ThreadPoolExecutor(2) as ex:
+    with cf.ThreadPoolExecutor(3) as ex:
         for res in ex.map(go, ready): print(res, flush=True)
     todo = [n for n in todo if n not in ready]

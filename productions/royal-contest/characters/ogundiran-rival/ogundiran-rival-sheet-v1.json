@@ -1,0 +1,17 @@
+{
+ "model": "google/nano-banana-3/text-to-image",
+ "refs": [],
+ "input": {
+  "model": "google/nano-banana-3/text-to-image",
+  "prompt": "ONE photorealistic CHARACTER REFERENCE SHEET, horizontal 16:9, split into THREE equal vertical panels side by side with thin white gutters, all three showing the SAME person with an identical face, tribal marks, hair, skin and costume. Every panel uses the same plain warm light-grey seamless studio backdrop and the same soft even key light with gentle fill, true-to-life deep skin tones with rich shadow detail. PANEL 1 (left): front-facing head-and-shoulders close-up, looking straight into the lens, sharp detail on eyes, skin texture and facial marks. PANEL 2 (middle): three-quarter view head-and-shoulders close-up turned to the left, showing the head, headwear, ears, jewellery and marks from the side. PANEL 3 (right): FULL-LENGTH COSTUME panel, the whole body head to toe, standing facing camera, feet fully inside the frame, so every garment, bead, amulet, weapon and the footwear read clearly. 85mm lens for the close-ups, 50mm for the full length. Pore-level skin texture, natural asymmetry, living eyes with catch-lights. SETTING: the royal city of Old Oyo, the Yoruba empire of West Africa (present-day Nigeria), around 1750, a legendary and historically grounded world. Authentic Yoruba material culture: hand-woven aso-oke and indigo adire cloth, coral and glass beads, cowrie shells, brass, wrought iron, carved wood, leather and red laterite earth. THE CHARACTER: Ogundiran, the reigning champion and the hero's rival, a towering, heavy, immensely strong man in his mid-forties, broad thick neck and shoulders, a little belly over hard muscle. Very dark ebony skin with a matte, ash-dusted look, clean-shaven head, no beard, a heavy brow, small hard eyes, a contemptuous half-sneer, a thick old scar running from his left temple across the cheekbone. TRIBAL MARKS: abaja marks, three deep horizontal lines crossed by short vertical ones on each cheek. Bare chest crossed by two leather bandoliers hung with small horn charms, gourd amulets and cowries, a wide belt of black leather with iron studs, a knee-length wrap of coarse hand-woven aso-oke in black, white and blood-red stripes, a thick iron armlet on each bicep with bound charms, iron anklets, bare feet. Several old blade scars on his arms and chest. In panel 3 he grips a heavy carved ebony war club (kumo) studded with iron nails in his right hand, a long iron-bladed spear in his left. Expression: menacing, arrogant, unbeaten. Real photography, true-to-life colour, subtle film grain, natural imperfections, believable and lived-in, not a render, not a cartoon, not a costume-party look. No text, no captions, no labels, no numbers, no watermark. ",
+  "aspect_ratio": "16:9",
+  "resolution": "2k",
+  "thinking_level": "high"
+ },
+ "result": {
+  "id": "3a9bab54a4674f729c1d7fce12b2c5d6",
+  "status": "completed",
+  "price": null,
+  "created_at": "2026-12-10T22:49:30.56686018Z"
+ }
+}
