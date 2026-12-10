@@ -162,7 +162,7 @@ def go(name):
                "thinking_level": "high"}
     if refs:
         payload["reference_images"] = [upload(r) for r in refs]; time.sleep(8)
-    for attempt in range(5):
+    for attempt in range(10):
         r = requests.post(f"{BASE}/model/generateImage", headers={**H, "Content-Type": "application/json"}, json=payload, timeout=120)
         if r.status_code >= 400: return f"FAIL {name} submit {r.status_code}: {r.text[:300]}"
         jid = r.json().get("data", r.json())["id"]; t0 = time.time()
@@ -173,8 +173,8 @@ def go(name):
             if j["status"] in ("completed", "failed") or time.time() - t0 > 600: break
         if j["status"] == "completed": break
         err = str(j.get("error"))
-        if any(s in err for s in ("exhausted", "still being prepared", "retry")) and attempt < 4:
-            print(f"  {name}: {err[:60]} -> retry {attempt+1}/4 in 30s", flush=True); time.sleep(30); continue
+        if any(s in err for s in ("exhausted", "still being prepared", "retry")) and attempt < 9:
+            print(f"  {name}: {err[:60]} -> retry {attempt+1}/9 in {30+15*attempt}s", flush=True); time.sleep(30+15*attempt); continue
         return f"FAIL {name}: {err[:300]}"
     out.write_bytes(requests.get(j["outputs"][0], timeout=300).content)
     meta = {"model": model, "refs": [str(r.relative_to(ROOT.parent)) for r in refs],
@@ -187,6 +187,6 @@ todo = sys.argv[1:] or list(JOBS)
 while todo:  # run in waves: a job whose reference images don't exist yet waits for the next wave
     ready = [n for n in todo if all(Path(r).exists() for r in JOBS[n][2])]
     if not ready: sys.exit(f"blocked, missing references for: {todo}")
-    with cf.ThreadPoolExecutor(4) as ex:
+    with cf.ThreadPoolExecutor(2) as ex:
         for res in ex.map(go, ready): print(res, flush=True)
     todo = [n for n in todo if n not in ready]
