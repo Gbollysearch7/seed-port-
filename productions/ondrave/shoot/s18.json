@@ -1,0 +1,14 @@
+{
+ "model": "bytedance/seedream-v5.5/edit",
+ "size": "2816*1584",
+ "refs": [
+  "characters/model-valentina-sheet-v2.jpg",
+  "characters/model-amara-sheet-v2.jpg",
+  "characters/model-zola-sheet-v1.jpg",
+  "characters/model-freya-sheet-v1.jpg",
+  "characters/model-noor-sheet-v1.jpg"
+ ],
+ "prompt": "A finished high-end activewear campaign frame, photoreal, 16:9, straight on, perfectly level and still. The five women from images 1 to 5, same faces, builds and outfits, stand side by side in a loose confident line on a seamless white cove, full length with feet in frame, left to right: slate, citron, oxblood, chalk white, graphite. Calm strong gazes to the lens, relaxed hands. Large soft key light, real contact shadows, natural skin. No equipment, no text.",
+ "id": "d6151b199efd427d8bfc1ae730b86b1a",
+ "price": "0.0525"
+}

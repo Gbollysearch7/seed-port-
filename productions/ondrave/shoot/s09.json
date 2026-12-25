@@ -1,0 +1,11 @@
+{
+ "model": "bytedance/seedream-v5.5/edit",
+ "size": "2816*1584",
+ "refs": [
+  "characters/model-amara-sheet-v2.jpg",
+  "shoot/loc-dressing.jpg"
+ ],
+ "prompt": "An unedited frame from a real person's phone video, horizontal 16:9. Phone wide lens, deep focus, slightly crooked framing, someone's elbow or a door edge cutting into frame, ordinary available light with mixed colour, slightly blown window highlights, mild sensor noise, a little motion blur on moving hands. Real unretouched skin: pores, shine, uneven tone, flyaway hair, no make-up look. Lived-in clutter, creased fabric. Caught mid-moment, nobody posing. Not a photoshoot, no studio light, no background blur, no beauty retouching, no phone interface, no captions, no other brand names or logos anywhere. Image 1 is AMARA (freckles, big honey-brown curls): keep face, hair and build exactly, wearing the citron full-length zip one-piece from the sheet. Image 2 is the location: same place and objects, but film from a clearly different position as described. The sheets are for identity only; output one single frame. FRAME: low on the floor: Amara, dressed, sits on the scuffed floor pulling a citron trainer lace tight, curls falling over her face, looking up at the phone with one eye closed. Only the named women are in frame, no men, no crew. Every garment stays on and fully covering.",
+ "id": "89a2129a3394472a85c3b069048fa48b",
+ "price": null
+}

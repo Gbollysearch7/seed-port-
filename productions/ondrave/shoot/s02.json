@@ -1,0 +1,14 @@
+{
+ "model": "bytedance/seedream-v5.5/edit",
+ "size": "2816*1584",
+ "refs": [
+  "characters/model-zola-sheet-v1.jpg",
+  "characters/model-amara-sheet-v2.jpg",
+  "characters/model-noor-sheet-v1.jpg",
+  "characters/model-freya-sheet-v1.jpg",
+  "shoot/loc-dressing.jpg"
+ ],
+ "prompt": "An unedited frame from a real person's phone video, horizontal 16:9. Phone wide lens, deep focus, slightly crooked framing, someone's elbow or a door edge cutting into frame, ordinary available light with mixed colour, slightly blown window highlights, mild sensor noise, a little motion blur on moving hands. Real unretouched skin: pores, shine, uneven tone, flyaway hair, no make-up look. Lived-in clutter, creased fabric. Caught mid-moment, nobody posing. Not a photoshoot, no studio light, no background blur, no beauty retouching, no phone interface, no captions, no other brand names or logos anywhere. Image 1 is ZOLA (deep-brown skin, braided ponytail): keep face, hair and build exactly, but wearing the plain home clothes described below, not the sheet outfit. Image 2 is AMARA (freckles, big honey-brown curls): keep face, hair and build exactly, but wearing the plain home clothes described below, not the sheet outfit. Image 3 is NOOR (olive skin, jet-black sleek low bun): keep face, hair and build exactly, but wearing the plain home clothes described below, not the sheet outfit. Image 4 is FREYA (fair skin, long blonde braid): keep face, hair and build exactly, but wearing the plain home clothes described below, not the sheet outfit. Image 5 is the location: same place and objects, but film from a clearly different position as described. The sheets are for identity only; output one single frame. FRAME: the phone comes through the door into the busy dressing room: Zola in a white t-shirt eating a croissant, Amara in a baggy white t-shirt waving, Noor in a black t-shirt bent over a bag, Freya in an old striped shirt tying her hair, all half turned. Only the named women are in frame, no men, no crew. Every garment stays on and fully covering.",
+ "id": "036504a93930436590ae8c16f5f4344c",
+ "price": null
+}

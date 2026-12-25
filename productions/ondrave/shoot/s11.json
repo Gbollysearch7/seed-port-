@@ -1,0 +1,13 @@
+{
+ "model": "bytedance/seedream-v5.5/edit",
+ "size": "2816*1584",
+ "refs": [
+  "characters/model-zola-sheet-v1.jpg",
+  "characters/model-amara-sheet-v2.jpg",
+  "characters/model-noor-sheet-v1.jpg",
+  "characters/model-freya-sheet-v1.jpg"
+ ],
+ "prompt": "An unedited frame from a real person's phone video, horizontal 16:9. Phone wide lens, deep focus, slightly crooked framing, someone's elbow or a door edge cutting into frame, ordinary available light with mixed colour, slightly blown window highlights, mild sensor noise, a little motion blur on moving hands. Real unretouched skin: pores, shine, uneven tone, flyaway hair, no make-up look. Lived-in clutter, creased fabric. Caught mid-moment, nobody posing. Not a photoshoot, no studio light, no background blur, no beauty retouching, no phone interface, no captions, no other brand names or logos anywhere. Image 1 is ZOLA (deep-brown skin, braided ponytail): keep face, hair and build exactly, wearing the oxblood cropped zip jacket and oxblood leggings from the sheet. Image 2 is AMARA (freckles, big honey-brown curls): keep face, hair and build exactly, wearing the citron full-length zip one-piece from the sheet. Image 3 is NOOR (olive skin, jet-black sleek low bun): keep face, hair and build exactly, wearing the graphite zip hooded jacket, hood down, and graphite leggings from the sheet. Image 4 is FREYA (fair skin, long blonde braid): keep face, hair and build exactly, wearing the chalk-white sleeveless zip vest and chalk-white leggings from the sheet. The sheets are for identity only; output one single frame. FRAME: filmed from behind, phone at hip height, walking fast down a scuffed white corridor toward a bright open studio door: Zola, Amara, Noor and Freya, Amara looking back over her shoulder laughing. Only the named women are in frame, no men, no crew. Every garment stays on and fully covering.",
+ "id": "604ad91e903c41149bba80eb038ff524",
+ "price": null
+}

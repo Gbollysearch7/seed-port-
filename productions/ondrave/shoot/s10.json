@@ -1,0 +1,14 @@
+{
+ "model": "bytedance/seedream-v5.5/edit",
+ "size": "2816*1584",
+ "refs": [
+  "characters/model-valentina-sheet-v2.jpg",
+  "characters/model-zola-sheet-v1.jpg",
+  "characters/model-amara-sheet-v2.jpg",
+  "characters/model-noor-sheet-v1.jpg",
+  "characters/model-freya-sheet-v1.jpg"
+ ],
+ "prompt": "An unedited frame from a real person's phone video, horizontal 16:9. Phone wide lens, deep focus, slightly crooked framing, someone's elbow or a door edge cutting into frame, ordinary available light with mixed colour, slightly blown window highlights, mild sensor noise, a little motion blur on moving hands. Real unretouched skin: pores, shine, uneven tone, flyaway hair, no make-up look. Lived-in clutter, creased fabric. Caught mid-moment, nobody posing. Not a photoshoot, no studio light, no background blur, no beauty retouching, no phone interface, no captions, no other brand names or logos anywhere. Image 1 is VALENTINA (dark waves, beauty mark): keep face, hair and build exactly, wearing the slate-blue sleeveless zip top and slate leggings from the sheet. Image 2 is ZOLA (deep-brown skin, braided ponytail): keep face, hair and build exactly, wearing the oxblood cropped zip jacket and oxblood leggings from the sheet. Image 3 is AMARA (freckles, big honey-brown curls): keep face, hair and build exactly, wearing the citron full-length zip one-piece from the sheet. Image 4 is NOOR (olive skin, jet-black sleek low bun): keep face, hair and build exactly, wearing the graphite zip hooded jacket, hood down, and graphite leggings from the sheet. Image 5 is FREYA (fair skin, long blonde braid): keep face, hair and build exactly, wearing the chalk-white sleeveless zip vest and chalk-white leggings from the sheet. The sheets are for identity only; output one single frame. FRAME: mirror video: all five women dressed crowd into the bulb-edged mirror, Valentina in front holding the phone at chest height, Zola leaning on her shoulder, Amara pulling a face, Noor fixing her zip, Freya squeezing in at the edge half cropped. The phone visible only in the reflection. Only the named women are in frame, no men, no crew. Every garment stays on and fully covering.",
+ "id": "a9103e0a25b24ad0b7a0cfa3f6e0f446",
+ "price": null
+}

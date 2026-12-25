@@ -1,0 +1,11 @@
+{
+ "model": "bytedance/seedream-v5.5/edit",
+ "size": "2816*1584",
+ "refs": [
+  "characters/model-freya-sheet-v1.jpg",
+  "shoot/loc-dressing.jpg"
+ ],
+ "prompt": "An unedited frame from a real person's phone video, horizontal 16:9. Phone wide lens, deep focus, slightly crooked framing, someone's elbow or a door edge cutting into frame, ordinary available light with mixed colour, slightly blown window highlights, mild sensor noise, a little motion blur on moving hands. Real unretouched skin: pores, shine, uneven tone, flyaway hair, no make-up look. Lived-in clutter, creased fabric. Caught mid-moment, nobody posing. Not a photoshoot, no studio light, no background blur, no beauty retouching, no phone interface, no captions, no other brand names or logos anywhere. Image 1 is FREYA (fair skin, long blonde braid): keep face, hair and build exactly, but wearing the plain home clothes described below, not the sheet outfit. Image 2 is the location: same place and objects, but film from a clearly different position as described. The sheets are for identity only; output one single frame. FRAME: seen in the bulb mirror from over her shoulder: Freya in an old striped shirt holds the chalk-white zip vest on its hanger under her chin, head tilted, deciding, nose scrunched. Only the named women are in frame, no men, no crew. Every garment stays on and fully covering.",
+ "id": "4af41dc29cd84977a79049bd6f468be8",
+ "price": null
+}

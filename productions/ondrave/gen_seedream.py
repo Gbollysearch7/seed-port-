@@ -5,7 +5,7 @@ Key: ATLAS_CLOUD_API_KEY from the environment."""
 import base64, json, os, sys, time, requests
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-from jobs_vlog import JOBS
+from jobs_shoot import JOBS
 ROOT = Path(__file__).resolve().parent
 BASE, H = "https://api.atlascloud.ai/api/v1", {"Authorization": f"Bearer {os.environ['ATLAS_CLOUD_API_KEY']}"}
 

@@ -14,6 +14,10 @@ PROMPT = "prompt-45s.txt"
 if take.startswith("vlog"):  # film 2: friends get dressed, then padel
     PROMPT = "prompt-vlog-45s.txt"
     REFS = [f"vlog/{k}.jpg" for k in ("k01","k02","k03","k04","k05","k06","k07b","k08b","k09c","k10c","k11b","k12c","k13c")] + [f"characters/{n}.jpg" for n in ("model-valentina-sheet-v2","model-zola-sheet-v1","model-amara-sheet-v2","kofi-sheet-v2")] + ["brand/end-card-16x9.png"]
+DUR = 45
+if take.startswith("shoot"):  # film 3: changing room, then campaign shoot on the padel court; sheets and prompt only
+    PROMPT, DUR = "prompt-shoot-35s.txt", 35
+    REFS = [f"characters/model-{n}.jpg" for n in ("valentina-sheet-v2", "zola-sheet-v1", "amara-sheet-v2", "noor-sheet-v1", "freya-sheet-v1")] + ["brand/end-card-16x9.png"]
 prompt = (HERE / PROMPT).read_text()
 
 def upload(rel):
@@ -26,11 +30,11 @@ def upload(rel):
 jf = out / "job.json"
 if not jf.exists():
     with ThreadPoolExecutor(7) as ex: urls = list(ex.map(upload, REFS))
-    body = {"model": "alibaba/happywan/reference-to-video", "prompt": prompt, "reference_images": urls, "resolution": res, "duration": 45, "aspect_ratio": "16:9", "generate_audio": True}
+    body = {"model": "alibaba/happywan/reference-to-video", "prompt": prompt, "reference_images": urls, "resolution": res, "duration": DUR, "aspect_ratio": "16:9", "generate_audio": True}
     time.sleep(8)
     r = requests.post(f"{BASE}/model/generateVideo", headers=H, json=body, timeout=120)
     if r.status_code >= 400: sys.exit(f"submit failed {r.status_code}: {r.text[:500]}")
-    jf.write_text(json.dumps({"id": r.json()["data"]["id"], "model": body["model"], "resolution": res, "duration": 45, "refs": REFS, "prompt": prompt}, indent=1))
+    jf.write_text(json.dumps({"id": r.json()["data"]["id"], "model": body["model"], "resolution": res, "duration": DUR, "refs": REFS, "prompt": prompt}, indent=1))
     print("submitted", r.json()["data"]["id"], flush=True)
 job, t0 = json.loads(jf.read_text()), time.time()
 while time.time() - t0 < 3000:
