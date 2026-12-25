@@ -1,0 +1,10 @@
+{
+ "model": "bytedance/seedream-v5.5/edit",
+ "size": "2816*1584",
+ "refs": [
+  "characters/model-amara-sheet-v1.jpg"
+ ],
+ "prompt": "Edit only the right panel: the citron zip-front one-piece continues down both legs as opaque full-length citron leggings to the ankles, one continuous garment in the same matte fabric, legs fully covered, with a subtle tone-on-tone stitched seam curving from hip to calf. No bare thigh. Keep her face, hair, pose, shoes, and the left and middle panels exactly the same.",
+ "id": "5d5712b08be14383a418e1d15d2aa8c1",
+ "price": null
+}

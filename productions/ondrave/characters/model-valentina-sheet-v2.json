@@ -1,0 +1,10 @@
+{
+ "model": "bytedance/seedream-v5.5/edit",
+ "size": "2816*1584",
+ "refs": [
+  "characters/model-valentina-sheet-v1.jpg"
+ ],
+ "prompt": "Edit only the face: she has exactly ONE small beauty mark, above the lip on the right side of the image, the same in all three panels. Remove the second mark on the left side of the upper lip in the left panel. Keep everything else exactly the same.",
+ "id": "6150085d99c043afac28dd96b8ab63b5",
+ "price": null
+}
