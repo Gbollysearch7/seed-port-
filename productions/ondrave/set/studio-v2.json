@@ -1,0 +1,10 @@
+{
+ "model": "bytedance/seedream-v5.5/edit",
+ "size": "2816*1584",
+ "refs": [
+  "set/studio-v1.jpg"
+ ],
+ "prompt": "Remove the duffel bag and shoes on the floor beside the left light stand, and the round reflector at the lower left corner. Fill with clean studio floor and wall. Keep everything else in the photograph exactly the same.",
+ "id": "74fd612a517c470a9a7e0f183937bd57",
+ "price": null
+}

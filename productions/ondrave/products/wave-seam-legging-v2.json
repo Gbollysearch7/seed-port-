@@ -1,0 +1,11 @@
+{
+ "model": "bytedance/seedream-v5.5/edit",
+ "size": "2816*1584",
+ "refs": [
+  "brand/ondrave-mark.png",
+  "products/wave-seam-legging-v1.jpg"
+ ],
+ "prompt": "Premium studio product photograph for an activewear brand, 16:9, large soft light from camera left, soft contact shadows, real fabric weave and stitching. Image 1 is the brand mark: a ring cut in half horizontally, the top half-ring slid to the left and the bottom half-ring slid to the right. Reproduce its shape exactly, small and crisp. The same oxblood ribbed legging as image 2, now laid perfectly flat and shot from directly above on a seamless oxblood #5E1B26 surface, tone on tone, the full garment from waistband to ankle lying diagonally across the frame with one leg visible in side profile. The raised curved seam sweeps in one long S-wave from hip to calf. One small chalk-white mark on the waistband. Raking light shows the rib texture.",
+ "id": "5be0ad805ed94a1b820010bea6df459e",
+ "price": null
+}

@@ -1,0 +1,10 @@
+{
+ "model": "bytedance/seedream-v5.5/edit",
+ "size": "2816*1584",
+ "refs": [
+  "brand/ondrave-mark.png"
+ ],
+ "prompt": "Premium studio product photograph for an activewear brand, 16:9, large soft light from camera left, soft contact shadows, real fabric weave and stitching. Image 1 is the brand mark: a ring cut in half horizontally, the top half-ring slid to the left and the bottom half-ring slid to the right. Reproduce its shape exactly, small and crisp. Macro of a chunky matte gunmetal zip on oxblood #5E1B26 ribbed performance fabric, zip half open on the flat garment, the pull tab die-cut in the exact shape of the split-ring mark, raking light over teeth and rib knit, shallow focus.",
+ "id": "2c02c0dec3444ffb9abee6494b472b42",
+ "price": null
+}

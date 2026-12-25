@@ -1,0 +1,15 @@
+{
+ "model": "bytedance/seedream-v5.5/edit",
+ "size": "2816*1584",
+ "refs": [
+  "characters/imani-sheet-v2.jpg",
+  "characters/mateo-sheet-v2.jpg",
+  "characters/hana-sheet-v2.jpg",
+  "characters/kofi-sheet-v2.jpg",
+  "characters/ingrid-sheet-v2.jpg",
+  "set/studio-v2.jpg"
+ ],
+ "prompt": "ONE single full-bleed 16:9 film still from a premium activewear commercial, one continuous image. Images 1 to 5 are casting sheets of five different people, used only for exact faces, hair, skin, builds and outfits. Image 6 is the studio: a chalk-white cyclorama; frame inside the clean white area. Every garment keeps its front zip and every person keeps their build. Exactly five people, true height differences, each in their own single-colour outfit from their sheet: image 1 woman in oxblood, image 2 man in slate blue, image 3 woman in citron, barefoot, image 4 the tallest, man in graphite hoodie, image 5 silver-haired woman in chalk white. Photoreal, true anatomy, fine film grain, no text. SHOT: wide reveal of the whole studio with its lights, flags and overhead light bank visible, the five stand close together in the middle, sweaty and relaxed, the woman in oxblood and the man in slate blue sharing a laugh, the others looking into the lens.",
+ "id": "f476d04d3225439e95005c59c04c7321",
+ "price": "0.0581"
+}

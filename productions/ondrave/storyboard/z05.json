@@ -1,0 +1,10 @@
+{
+ "model": "bytedance/seedream-v5.5/edit",
+ "size": "2816*1584",
+ "refs": [
+  "characters/kofi-sheet-v2.jpg"
+ ],
+ "prompt": "ONE single full-bleed 16:9 film still from a premium activewear commercial shot in a studio, one continuous image. Image 1 is a casting sheet: use it only for the person's exact face, hair, skin, build and outfit, including the small brand mark. Photoreal, real skin with pores and sweat, true anatomy, fine film grain, no captions, no text. Keep the build and the ZIP-FRONT garment exactly as on the sheet. SET: seamless graphite #23262A wall and floor, tone on tone with the outfit, a narrow cool rim light from behind right, light haze. SHOT: medium close-up, he finishes pulling the zip of his graphite hoodie to the chest with a hand wrapped in plain black cotton and lifts his eyes straight into the lens, rim light on jaw and shoulder.",
+ "id": "e12090dd9b944c4ebac23bf065299de6",
+ "price": "0.0301"
+}

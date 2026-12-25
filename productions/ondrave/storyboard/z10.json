@@ -1,0 +1,10 @@
+{
+ "model": "bytedance/seedream-v5.5/edit",
+ "size": "2816*1584",
+ "refs": [
+  "characters/ingrid-sheet-v2.jpg"
+ ],
+ "prompt": "ONE single full-bleed 16:9 film still from a premium activewear commercial shot in a studio, one continuous image. Image 1 is a casting sheet: use it only for the person's exact face, hair, skin, build and outfit, including the small brand mark. Photoreal, real skin with pores and sweat, true anatomy, fine film grain, no captions, no text. Keep the build and the ZIP-FRONT garment exactly as on the sheet. SET: seamless chalk-white #EEF0EE wall and floor, tone on tone with the outfit, soft light from camera left, gentle grey shadow side. SHOT: full body, she drives a plain grey slam ball overhead at full stretch, up on the balls of her feet, arms and shoulders working, fierce focus, front zip of the vest clearly visible.",
+ "id": "1508184a23ca404ca56312259a6c0fab",
+ "price": null
+}

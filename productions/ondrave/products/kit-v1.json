@@ -1,0 +1,11 @@
+{
+ "model": "bytedance/seedream-v5.5/edit",
+ "size": "2816*1584",
+ "refs": [
+  "brand/ondrave-mark.png",
+  "brand/ondrave-wordmark.png"
+ ],
+ "prompt": "Premium studio product photograph for an activewear brand, 16:9, large soft light from camera left, soft contact shadows, real fabric weave and stitching. Image 1 is the brand mark: a ring cut in half horizontally, the top half-ring slid to the left and the bottom half-ring slid to the right. Reproduce its shape exactly, small and crisp. Image 2 is the wordmark 'ondrave', lowercase, whose first letter is the split ring. Reproduce it exactly. A still life on a slate-blue #7C93A6 seamless set: a structured graphite gym duffel with the chalk-white wordmark on its side, a matte citron #D4DF3A steel water bottle with a graphite mark, a rolled oxblood #5E1B26 training mat with a chalk-white mark on its outer end, and a folded chalk-white towel. Clean overlapping arrangement, low camera, plenty of empty space above.",
+ "id": "a905438840ee4e39a22b7bbb45952152",
+ "price": null
+}

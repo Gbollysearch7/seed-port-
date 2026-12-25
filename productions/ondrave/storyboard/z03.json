@@ -1,0 +1,10 @@
+{
+ "model": "bytedance/seedream-v5.5/edit",
+ "size": "2816*1584",
+ "refs": [
+  "characters/mateo-sheet-v2.jpg"
+ ],
+ "prompt": "ONE single full-bleed 16:9 film still from a premium activewear commercial shot in a studio, one continuous image. Image 1 is a casting sheet: use it only for the person's exact face, hair, skin, build and outfit, including the small brand mark. Photoreal, real skin with pores and sweat, true anatomy, fine film grain, no captions, no text. Keep the build and the ZIP-FRONT garment exactly as on the sheet. SET: seamless slate-blue #7C93A6 wall and floor, tone on tone with the outfit, large soft key light from camera left. SHOT: waist-up, looking down, he pulls the front zip of his slate training jacket up with one hand, chalk on his fingers, a little chalk dust hanging in the light.",
+ "id": "9bdff21123654fbc9cf93f55854ec258",
+ "price": null
+}

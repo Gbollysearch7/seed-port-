@@ -1,0 +1,10 @@
+{
+ "model": "bytedance/seedream-v5.5/edit",
+ "size": "2816*1584",
+ "refs": [
+  "characters/hana-sheet-v2.jpg"
+ ],
+ "prompt": "ONE single full-bleed 16:9 film still from a premium activewear commercial shot in a studio, one continuous image. Image 1 is a casting sheet: use it only for the person's exact face, hair, skin, build and outfit, including the small brand mark. Photoreal, real skin with pores and sweat, true anatomy, fine film grain, no captions, no text. Keep the build and the ZIP-FRONT garment exactly as on the sheet. SET: seamless citron #D4DF3A wall and floor, tone on tone with the outfit, broad even top light, one clean soft shadow under the body. SHOT: close detail of her outer leg from mid-thigh to ankle in side profile as she rises onto the ball of one bare foot, calf engaged, raking light making the raised S-wave seam of the citron garment stand out from thigh to calf.",
+ "id": "e153732c6df34126838bc8721bc0a7b7",
+ "price": null
+}

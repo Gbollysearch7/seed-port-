@@ -1,0 +1,11 @@
+{
+ "model": "bytedance/seedream-v5.5/edit",
+ "size": "2816*1584",
+ "refs": [
+  "brand/ondrave-mark.png",
+  "products/range-v2.jpg"
+ ],
+ "prompt": "Premium studio product photograph for an activewear brand, 16:9, large soft light from camera left, soft contact shadows, real fabric weave and stitching. Image 1 is the brand mark: a ring cut in half horizontally, the top half-ring slid to the left and the bottom half-ring slid to the right. Reproduce its shape exactly, small and crisp. Same set, light and spacing as image 2, but a new five-piece ZIP-FRONT collection on invisible mannequins, left to right: 1 OXBLOOD #5E1B26 cropped racer-back training top, full front zip; 2 SLATE BLUE #7C93A6 short-sleeve full-zip training jacket; 3 CITRON #D4DF3A long-sleeve fitted jacket with stand collar and full front zip; 4 GRAPHITE #23262A full-zip hoodie; 5 CHALK WHITE sleeveless full-zip vest with stand collar. Every zip runs straight down the centre front with a chunky matte metal puller. One small mark on each left chest. No other text.",
+ "id": "9f3b8ae5ce42420eb7ecde668342d83e",
+ "price": "0.0357"
+}

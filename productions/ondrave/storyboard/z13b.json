@@ -1,0 +1,11 @@
+{
+ "model": "bytedance/seedream-v5.5/edit",
+ "size": "2816*1584",
+ "refs": [
+  "storyboard/z13.jpg",
+  "characters/kofi-sheet-v2.jpg"
+ ],
+ "prompt": "Edit image 1: only the man in the graphite hoodie, second from right, now has his hood DOWN resting behind his neck, showing his short twists and tapered sides exactly as in image 2. Keep everything else exactly the same.",
+ "id": "5d266597c9ed4181818a17cc99f244f4",
+ "price": null
+}

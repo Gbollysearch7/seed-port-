@@ -1,0 +1,11 @@
+{
+ "model": "bytedance/seedream-v5.5/edit",
+ "size": "2816*1584",
+ "refs": [
+  "products/range-v1.jpg",
+  "characters/imani-sheet-v1.jpg"
+ ],
+ "prompt": "Edit image 1: replace only the first garment on the left, the oxblood long-sleeve top, with the sleeveless high-neck cropped racer-back training top worn by the woman in image 2, shown empty on an invisible mannequin with the same chalk-white mark on the left chest. Keep the other four garments, marks, wall, floor and light exactly the same.",
+ "id": "48d7793696034652a89e16c88855731e",
+ "price": null
+}
