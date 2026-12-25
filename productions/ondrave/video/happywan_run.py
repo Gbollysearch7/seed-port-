@@ -18,6 +18,9 @@ DUR = 45
 if take.startswith("shoot"):  # film 3: changing room, then campaign shoot on the padel court; sheets and prompt only
     PROMPT, DUR = "prompt-shoot-35s.txt", 35
     REFS = [f"characters/model-{n}.jpg" for n in ("valentina-sheet-v2", "zola-sheet-v1", "amara-sheet-v2", "noor-sheet-v1", "freya-sheet-v1")] + ["brand/end-card-16x9.png"]
+if take.startswith("patch"):  # film 3, seconds 16-20 again
+    PROMPT, DUR = "prompt-shoot-patch.txt", 4
+    REFS = [f"characters/model-{n}.jpg" for n in ("valentina-sheet-v2", "zola-sheet-v1", "amara-sheet-v2", "noor-sheet-v1", "freya-sheet-v1")] + ["video/shoot1/ref-room.jpg", "video/shoot1/ref-court.jpg"]
 prompt = (HERE / PROMPT).read_text()
 
 def upload(rel):
