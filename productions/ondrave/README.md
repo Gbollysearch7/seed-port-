@@ -42,3 +42,8 @@ Three 15 s clips on Atlas (Seedance reference-to-video) from the storyboard fram
 - Rendered in one pass with HappyWan reference-to-video on Atlas Cloud: `video/happywan_run.py`, prompt in `video/prompt-45s.txt`. This replaces the earlier Seedance plan.
 - `video/finish.sh` reverses and slows Mateo's zip shot (it rendered opening, not closing), swaps in the vector end card and raises the sound level.
 - `characters/model-*-sheet-*.jpg` are five further campaign models (Zola, Valentina v2, Amara v2, Noor, Freya). They are not in take 1.
+
+## Film 3: court shoot, 35 s (done)
+- `video/ondrave-court-shoot-35s-480p.mp4`: Zola, Valentina, Amara, Noor and Freya, changing room to a campaign shoot on a padel court. Phone-vlog look that turns into the ad.
+- HappyWan 480p from the five model sheets, the end card and `video/prompt-shoot-35s.txt`. Seconds 16-20 come from `patch1` (the first take showed Freya twice). Edit: `video/finish-shoot.sh`.
+- Set aside, not used: `video/vlog1` (padel game with Kofi), and the stills in `vlog/` and `shoot/`.
