@@ -5,7 +5,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent; out = HERE / sys.argv[1]; out.mkdir(exist_ok=True); jf = out / "job.json"
 BASE, H = "https://api.atlascloud.ai/api/v1", {"Authorization": f"Bearer {os.environ['ATLAS_CLOUD_API_KEY']}"}
 if not jf.exists():
-    body = {"model": "alibaba/happywan/text-to-video", "prompt": (HERE / ("prompt-spain-35s.txt" if sys.argv[1].startswith("spain") else "prompt-35s.txt")).read_text(), "resolution": "480p", "duration": 35, "aspect_ratio": "16:9", "generate_audio": True}
+    body = {"model": "alibaba/happywan/text-to-video", "prompt": (HERE / ("prompt-arena-35s.txt" if sys.argv[1].startswith("arena") else "prompt-spain-35s.txt" if sys.argv[1].startswith("spain") else "prompt-35s.txt")).read_text(), "resolution": "480p", "duration": 35, "aspect_ratio": "16:9", "generate_audio": True}
     r = requests.post(f"{BASE}/model/generateVideo", headers=H, json=body, timeout=120)
     if r.status_code >= 400: sys.exit(f"submit failed {r.status_code}: {r.text[:500]}")
     jf.write_text(json.dumps({"id": r.json()["data"]["id"], **body}, indent=1)); print("submitted", flush=True)
