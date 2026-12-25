@@ -36,3 +36,9 @@ All models are fictional and AI-generated.
 
 ## Next: motion
 Three 15 s clips on Atlas (Seedance reference-to-video) from the storyboard frames and casting sheets, then edit, music, voice-over and the vector end card.
+
+## Film: take 1 (done)
+- `video/ondrave-45s-480p.mp4` is the finished 45 s film (854x480, 24 fps).
+- Rendered in one pass with HappyWan reference-to-video on Atlas Cloud: `video/happywan_run.py`, prompt in `video/prompt-45s.txt`. This replaces the earlier Seedance plan.
+- `video/finish.sh` reverses and slows Mateo's zip shot (it rendered opening, not closing), swaps in the vector end card and raises the sound level.
+- `characters/model-*-sheet-*.jpg` are five further campaign models (Zola, Valentina v2, Amara v2, Noor, Freya). They are not in take 1.
