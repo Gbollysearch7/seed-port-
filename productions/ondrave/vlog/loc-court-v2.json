@@ -1,0 +1,10 @@
+{
+ "model": "bytedance/seedream-v5.5/edit",
+ "size": "2816*1584",
+ "refs": [
+  "vlog/loc-court.jpg"
+ ],
+ "prompt": "Same padel court, same light, completely empty of people: remove the person, arm and hair at the left edge and show the green mesh fence there instead. Keep everything else.",
+ "id": "e1edcf40559149c4b8b7ec8b232b91cb",
+ "price": null
+}

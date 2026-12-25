@@ -1,0 +1,10 @@
+{
+ "model": "bytedance/seedream-v5.5/edit",
+ "size": "2816*1584",
+ "refs": [
+  "vlog/k13b.jpg"
+ ],
+ "prompt": "The woman in the middle wears full-length oxblood leggings to the ankles, legs fully covered, not shorts. Keep everything else exactly the same, same phone-video look.",
+ "id": "6636dfa77c224a9f8f31ff89a50fd904",
+ "price": null
+}

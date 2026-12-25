@@ -10,7 +10,11 @@ take = sys.argv[1]; res = sys.argv[2] if len(sys.argv) > 2 else "480p"
 out = HERE / take; out.mkdir(exist_ok=True)
 FRAMES = ["z01","z02","z03","z04","z05","z06","z07","z08b","z09","z10","z11","z12","z13b","z14"]
 REFS = [f"storyboard/{f}.jpg" for f in FRAMES] + [f"characters/{n}-sheet-v2.jpg" for n in ("imani","mateo","hana","kofi","ingrid")] + ["products/zip-detail-v1.jpg", "brand/end-card-16x9.png"]
-prompt = (HERE / "prompt-45s.txt").read_text()
+PROMPT = "prompt-45s.txt"
+if take.startswith("vlog"):  # film 2: friends get dressed, then padel
+    PROMPT = "prompt-vlog-45s.txt"
+    REFS = [f"vlog/{k}.jpg" for k in ("k01","k02","k03","k04","k05","k06","k07b","k08b","k09c","k10c","k11b","k12c","k13c")] + [f"characters/{n}.jpg" for n in ("model-valentina-sheet-v2","model-zola-sheet-v1","model-amara-sheet-v2","kofi-sheet-v2")] + ["brand/end-card-16x9.png"]
+prompt = (HERE / PROMPT).read_text()
 
 def upload(rel):
     for _ in range(3):

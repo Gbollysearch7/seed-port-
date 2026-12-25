@@ -1,0 +1,10 @@
+{
+ "model": "bytedance/seedream-v5.5/edit",
+ "size": "2816*1584",
+ "refs": [
+  "vlog/k10b.jpg"
+ ],
+ "prompt": "Her oxblood zip jacket has full-length LONG sleeves to the wrists on both arms. Remove the bit of arm at the far left edge. Keep everything else exactly the same, same phone-video look.",
+ "id": "19d45dd96b0842e69675071fe56d6dbc",
+ "price": null
+}

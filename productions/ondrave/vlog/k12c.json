@@ -1,0 +1,10 @@
+{
+ "model": "bytedance/seedream-v5.5/edit",
+ "size": "2816*1584",
+ "refs": [
+  "vlog/k12b.jpg"
+ ],
+ "prompt": "Remove the phone and the hand at the top left: his raised arm simply runs out of frame at the top left corner toward the lens as in a selfie. Keep everything else exactly the same, same phone-video look.",
+ "id": "097c0863619a4694b7bc536ef04cd5a6",
+ "price": null
+}

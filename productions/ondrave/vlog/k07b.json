@@ -1,0 +1,10 @@
+{
+ "model": "bytedance/seedream-v5.5/edit",
+ "size": "2816*1584",
+ "refs": [
+  "vlog/k07.jpg"
+ ],
+ "prompt": "Remove the printed word on the black racket bag so the bag is plain, and remove the arm at the far left edge. Keep everything else exactly the same.",
+ "id": "cd5f7232658a41948ff1015a6207c2fc",
+ "price": null
+}

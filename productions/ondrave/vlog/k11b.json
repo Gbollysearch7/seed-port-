@@ -1,0 +1,11 @@
+{
+ "model": "bytedance/seedream-v5.5/edit",
+ "size": "2816*1584",
+ "refs": [
+  "characters/model-amara-sheet-v2.jpg",
+  "vlog/loc-court-v2.jpg"
+ ],
+ "prompt": "An unedited frame from a real person's phone video, horizontal 16:9. Phone wide lens, deep focus, slightly crooked framing, someone's elbow or a door edge cutting into frame, ordinary available light with mixed colour, slightly blown window highlights, mild sensor noise, a little motion blur on moving hands. Real unretouched skin: pores, shine, uneven tone, flyaway hair, no make-up look. Lived-in clutter, creased fabric. Caught mid-moment, nobody posing. Not a photoshoot, no studio light, no background blur, no beauty retouching, no phone interface, no captions, no other brand names or logos anywhere. Image 1 is AMARA (freckles, big honey-brown curls): keep face, hair and build exactly, wearing the citron full-length zip one-piece from the sheet. Image 2 is the location: same place, same objects. The sheets are for identity only; output one single frame. FRAME: filmed through the smudged glass back wall from outside: Amara running straight at the glass with racket low to scoop a ball that is bouncing off it, curls flying, mouth open laughing, reflections of trees on the glass. Image of the court shows WHICH court it is, NOT the camera angle: film from a clearly different position as described. Only the named people are in frame. Padel rackets are short, solid, stringless, plain black with drilled holes. ",
+ "id": "3c4ec0aa7dd64dd3ab150e337ab9ce8b",
+ "price": "0.0357"
+}

@@ -1,0 +1,10 @@
+{
+ "model": "bytedance/seedream-v5.5/edit",
+ "size": "2816*1584",
+ "refs": [
+  "vlog/k09.jpg"
+ ],
+ "prompt": "Remove the person, arm and hair at the left edge, show the green mesh fence there. Move the camera closer so the man is larger and the frame tilts slightly; the yellow ball is in mid-air just behind his shoulder, clearly missed. Keep everything else exactly the same, same phone-video look.",
+ "id": "5d04d4d8817a44d08280dc8be84598c2",
+ "price": null
+}

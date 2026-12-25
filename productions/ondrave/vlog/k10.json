@@ -1,0 +1,11 @@
+{
+ "model": "bytedance/seedream-v5.5/edit",
+ "size": "2816*1584",
+ "refs": [
+  "characters/model-zola-sheet-v1.jpg",
+  "vlog/loc-court.jpg"
+ ],
+ "prompt": "An unedited frame from a real person's phone video, horizontal 16:9. Phone wide lens, deep focus, slightly crooked framing, someone's elbow or a door edge cutting into frame, ordinary available light with mixed colour, slightly blown window highlights, mild sensor noise, a little motion blur on moving hands. Real unretouched skin: pores, shine, uneven tone, flyaway hair, no make-up look. Lived-in clutter, creased fabric. Caught mid-moment, nobody posing. Not a photoshoot, no studio light, no background blur, no beauty retouching, no phone interface, no captions, no other brand names or logos anywhere. Image 1 is ZOLA (deep-brown skin, braided ponytail): keep face, hair and build exactly, wearing the oxblood cropped zip jacket and oxblood leggings from the sheet. Image 2 is the location: same place, same objects. The sheets are for identity only; output one single frame. FRAME: Zola at the net, knees bent, punching a clean backhand volley, eyes locked on the yellow ball just off her racket, braids swinging, sand kicking from her shoes. Padel rackets are short, solid, stringless, plain black with drilled holes. ",
+ "id": "dde38ddecda1478d8778557442e70e2a",
+ "price": null
+}

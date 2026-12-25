@@ -1,0 +1,11 @@
+{
+ "model": "bytedance/seedream-v5.5/edit",
+ "size": "2816*1584",
+ "refs": [
+  "brand/ondrave-mark.png",
+  "products/zip-range-v1.jpg"
+ ],
+ "prompt": "An unedited frame from a real person's phone video, horizontal 16:9. Phone wide lens, deep focus, slightly crooked framing, someone's elbow or a door edge cutting into frame, ordinary available light with mixed colour, slightly blown window highlights, mild sensor noise, a little motion blur on moving hands. Real unretouched skin: pores, shine, uneven tone, flyaway hair, no make-up look. Lived-in clutter, creased fabric. Caught mid-moment, nobody posing. Not a photoshoot, no studio light, no background blur, no beauty retouching, no phone interface, no captions, no other brand names or logos anywhere. A real rented-flat bedroom at 9 am, nobody in it: unmade bed with a grey duvet, a tall leaning mirror, trainers and a tote bag on the wooden floor, a half-drunk coffee on the windowsill, sun through thin curtains, and a simple black metal clothes rail holding five garments on plain wooden hangers: an oxblood #5E1B26 cropped long-sleeve zip jacket, a slate-blue #7C93A6 sleeveless zip top, a citron #D4DF3A long-sleeve zip one-piece, a graphite #23262A zip hoodie, matching leggings folded over hangers, each with one small split-ring mark (image 1) on the left chest. Garments as in image 2.",
+ "id": "c36fe52fc04040dd95b2243a90e32474",
+ "price": null
+}

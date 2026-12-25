@@ -1,0 +1,8 @@
+{
+ "model": "bytedance/seedream-v5.5/text-to-image",
+ "size": "2816*1584",
+ "refs": [],
+ "prompt": "An unedited frame from a real person's phone video, horizontal 16:9. Phone wide lens, deep focus, slightly crooked framing, someone's elbow or a door edge cutting into frame, ordinary available light with mixed colour, slightly blown window highlights, mild sensor noise, a little motion blur on moving hands. Real unretouched skin: pores, shine, uneven tone, flyaway hair, no make-up look. Lived-in clutter, creased fabric. Caught mid-moment, nobody posing. Not a photoshoot, no studio light, no background blur, no beauty retouching, no phone interface, no captions, no other brand names or logos anywhere. An outdoor PADEL court on a bright partly cloudy morning, empty, filmed from just inside the side door: blue artificial turf with scattered sand and worn patches, white lines, a low net across the middle, tall clear glass back walls with smudges and ball marks, green metal mesh side fences, floodlight poles, trees and flats beyond, a bench with towels and water bottles, a few yellow balls.",
+ "id": "c37582ac5fac4165a2389016d275ba66",
+ "price": null
+}
