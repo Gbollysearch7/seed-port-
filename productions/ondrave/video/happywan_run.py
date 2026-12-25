@@ -21,6 +21,8 @@ if take.startswith("shoot"):  # film 3: changing room, then campaign shoot on th
 if take.startswith("patch"):  # film 3, seconds 16-20 again
     PROMPT, DUR = "prompt-shoot-patch.txt", 4
     REFS = [f"characters/model-{n}.jpg" for n in ("valentina-sheet-v2", "zola-sheet-v1", "amara-sheet-v2", "noor-sheet-v1", "freya-sheet-v1")] + ["video/shoot1/ref-room.jpg", "video/shoot1/ref-court.jpg"]
+if take.startswith("doc"):  # film 4: Zola, documentary portrait
+    PROMPT, DUR, REFS = "prompt-doc-35s.txt", 35, ["characters/model-zola-sheet-v1.jpg", "brand/end-card-16x9.png"]
 prompt = (HERE / PROMPT).read_text()
 
 def upload(rel):
