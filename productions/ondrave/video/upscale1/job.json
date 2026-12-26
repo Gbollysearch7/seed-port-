@@ -2,5 +2,6 @@
  "id": "6fd9ec59c80a430882f326313224d6f2",
  "model": "atlascloud/video-upscaler",
  "source": "ondrave-court-shoot-35s-480p.mp4",
- "target": "1080p"
+ "target": "1080p",
+ "price": null
 }

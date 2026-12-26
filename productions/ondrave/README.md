@@ -47,3 +47,5 @@ Three 15 s clips on Atlas (Seedance reference-to-video) from the storyboard fram
 - `video/ondrave-court-shoot-35s-480p.mp4`: Zola, Valentina, Amara, Noor and Freya, changing room to a campaign shoot on a padel court. Phone-vlog look that turns into the ad.
 - HappyWan 480p from the five model sheets, the end card and `video/prompt-shoot-35s.txt`. Seconds 16-20 come from `patch1` (the first take showed Freya twice). Edit: `video/finish-shoot.sh`.
 - Set aside, not used: `video/vlog1` (padel game with Kofi), and the stills in `vlog/` and `shoot/`.
+
+- 1080p version: `video/ondrave-court-shoot-35s-1080p.mp4` (Atlas video-upscaler output blended with the 480p original, `video/upscale.py` and `video/finish-1080.sh`).
